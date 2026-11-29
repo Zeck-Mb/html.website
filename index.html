@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Zeck Andrei Belino | Portfolio</title>
+    <title>Zeck Andrei Belino | Z-TECH Creative Lab</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -13,21 +12,54 @@
 <body>
 
     <header id="top">
-        <img src="profile.jpg" alt="Portrait of Zeck Andrei Belino">
+        <div class="hero-content">
+            <p class="eyebrow">&lt; Z-TECH CREATIVE LAB / 2026 &gt;</p>
 
-        <p>&lt; Web Designer in College &gt;</p>
+            <img src="profile.jpg" alt="Portrait of Zeck Andrei Belino">
 
-        <h1>Zeck Andrei Belino</h1>
+            <h1>Zeck <span>Andrei</span> Belino</h1>
 
-        <p>Future Junior Web Designer</p>
+            <p class="hero-role">College Web Designer in Progress</p>
 
-        <a class="hero-button" href="#projects">
-            View My Projects
-        </a>
+            <p class="hero-description">
+                I turn creative ideas into clean, interactive, and user-friendly
+                digital experiences.
+            </p>
+
+            <div class="hero-actions">
+                <a class="hero-button" href="#projects">
+                    Explore My Work
+                </a>
+
+                <a class="hero-button secondary-button" href="#contact">
+                    Contact Me
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <strong>04</strong>
+                    <span>Projects</span>
+                </div>
+
+                <div>
+                    <strong>07</strong>
+                    <span>Skills</span>
+                </div>
+
+                <div>
+                    <strong>01</strong>
+                    <span>Big Goal</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-symbol" aria-hidden="true">Z</div>
     </header>
 
     <nav aria-label="Main navigation">
-        <a href="#about">About Me</a>
+        <a href="#top">Home</a>
+        <a href="#about">About</a>
         <a href="#achievements">Achievements</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
@@ -37,157 +69,271 @@
     <main>
 
         <section id="about">
+            <p class="section-kicker"></p>
             <h2>About Me</h2>
 
             <p>
-                Hello! I am Zeck Andrei Belino, a student interested in web design
-                and technology. I enjoy creating creative, clean, and user-friendly
-                websites using HTML and CSS.
+                Hello! I am Zeck Andrei Belino, a student interested in web design,
+                programming, and technology. I enjoy creating creative, clean,
+                and user-friendly websites using HTML and CSS.
             </p>
+
+            <div class="about-highlights">
+                <div class="highlight-card">
+                    <strong>Design</strong>
+                    <span>Creative visual layouts</span>
+                </div>
+
+                <div class="highlight-card">
+                    <strong>Code</strong>
+                    <span>HTML, CSS, C++, and Java</span>
+                </div>
+
+                <div class="highlight-card">
+                    <strong>Goal</strong>
+                    <span>Future Lead web designer</span>
+                </div>
+            </div>
         </section>
 
         <section id="achievements">
+            <p class="section-kicker"></p>
             <h2>My Achievements</h2>
 
-            <ul>
+            <ul class="achievement-list">
                 <li>Created my first personal portfolio website</li>
                 <li>Learned the basic structure of HTML</li>
                 <li>Practiced designing webpages using CSS</li>
                 <li>Created a personal Z-TECH design concept</li>
-                <li>Learned the basics of C++ programming</li>
-                <li>Learned the basics of JavaScript</li>
+                <li>Learned the basics of C++</li>
+                <li>Learned the basics of Java</li>
             </ul>
         </section>
 
         <section id="projects">
-            <h2>My Projects</h2>
+            <p class="section-kicker"></p>
+            <h2>Projects That Show My Progress</h2>
 
-            <div class="project-container">
+            <p class="section-intro">
+                Explore my work by category. This project filter uses HTML and CSS
+            </p>
 
-                <article class="project-card">
-                    <h3>Personal Portfolio</h3>
+            <div class="project-filter">
 
-                    <p>
-                        A personal portfolio website created using HTML and CSS.
-                    </p>
+                <input type="radio"
+                       name="project-filter"
+                       id="filter-all"
+                       checked>
 
-                    <a href="#about">Learn More</a>
-                </article>
+                <input type="radio"
+                       name="project-filter"
+                       id="filter-design">
 
-                <article class="project-card">
-                    <h3>Z-TECH Design</h3>
+                <input type="radio"
+                       name="project-filter"
+                       id="filter-programming">
 
-                    <p>
-                        A creative technology-inspired logo and business card concept.
-                    </p>
+                <input type="radio"
+                       name="project-filter"
+                       id="filter-Website">
 
-                    <a href="#contact">View Details</a>
-                </article>
+                <div class="filter-buttons">
+                    <label for="filter-all">All Projects</label>
+                    <label for="filter-design">Z-Tech Design</label>
+                    <label for="filter-programming">Programming</label>
+                    <label for="filter-Website"> Website</label>
+                </div>
 
-                <article class="project-card">
-                    <h3>C++ Practice</h3>
-
-                    <p>
-                        Basic programming exercises using variables, loops,
-                        conditions, and data types.
-                    </p>
-
-                    <a href="#skills">See Skills</a>
-                </article>
-
-                <article class="project-card">
-                    <h3>Java Practice</h3>
-
-                    <p>
-                        Basic programming exercises using variables, loops,
-                        conditions, and data types.
-                    </p>
-
-                    <a href="#skills">See Skills</a>
-                </article>
+                <div class="project-container">
 
 
+                    <article class="project-card design">
+                        <div class="project-thumbnail ztech-thumbnail">
+                            <span>Z-TECH</span>
+                            <small></small>
+                        </div>
+
+                        <span class="project-tag">Brand Design</span>
+
+                        <h3>Z-TECH Design</h3>
+
+                        <p>
+                            A creative technology-inspired logo and business card
+                            concept.
+                        </p>
+
+                        <details>
+                            <summary>View Details</summary>
+                            <p>
+                                This concept uses a dark blue and lime color system
+                                to create a modern technology-inspired identity.
+                            </p>
+                        </details>
+                    </article>
+
+                    <article class="project-card design">
+                        <div class="project-thumbnail ztech-thumbnail">
+                            <span>Z-TECH</span>
+                            <small></small>
+                        </div>
+
+                        <span class="project-tag">Website</span>
+
+                        <h3>Websites</h3>
+
+                        <p>
+                            A creative technology-inspired logo and business card
+                            concept.
+                        </p>
+
+                        <details>
+                            <summary>View Details</summary>
+                            <p>
+                                This concept uses a dark blue and lime color system
+                                to create a modern technology-inspired identity.
+                            </p>
+                        </details>
+                    </article>
+
+                    <article class="project-card programming">
+                        <div class="project-thumbnail cpp-thumbnail">
+                            <span>C++</span>
+                        </div>
+
+                        <span class="project-tag">Programming</span>
+
+                        <h3>C++ Practice</h3>
+
+                        <p>
+                            Basic programming exercises using variables, loops,
+                            conditions, and data types.
+                        </p>
+
+                        <details>
+                            <summary>View Details</summary>
+                            <p>
+                                This project helped me practice logical thinking
+                                and problem-solving through basic C++ programs.
+                            </p>
+                        </details>
+                    </article>
+
+                    <article class="project-card programming">
+                        <div class="project-thumbnail java-thumbnail">
+                            <span>JAVA</span>
+                            
+                        </div>
+
+                        <span class="project-tag">Programming</span>
+
+                        <h3>Java Practice</h3>
+
+                        <p>
+                            Basic programming exercises using variables, loops,
+                            conditions, and data types.
+                        </p>
+
+                        <details>
+                            <summary>View Details</summary>
+                            <p>
+                                This project helped me understand the fundamentals
+                                of Java programming and structured code.
+                            </p>
+                        </details>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <p class="section-kicker"></p>
+            <h2>My Skills</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill">
+                    <div class="skill-label">
+                        <span>HTML</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <span style="width: 80%;"></span>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-label">
+                        <span>CSS</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <span style="width: 80%;"></span>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-label">
+                        <span>Basic C++</span>
+                        <span>100%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <span style="width: 100%;"></span>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-label">
+                        <span>Basic Java</span>
+                        <span>100%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <span style="width: 100%;"></span>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-label">
+                        <span>Basic Web Design</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <span style="width: 75%;"></span>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-label">
+                        <span>Creative Thinking</span>
+                        <span>100%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <span style="width: 100%;"></span>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-label">
+                        <span>Problem Solving</span>
+                        <span>100%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <span style="width: 100%;"></span>
+                    </div>
+                </div>
 
             </div>
         </section>
 
-       <section id="skills">
-    <h2>My Skills</h2>
-
-    <div class="skill">
-        <div class="skill-label">
-            <span>HTML</span>
-            <span>80%</span>
-        </div>
-        <div class="skill-bar">
-            <span style="width: 80%;"></span>
-        </div>
-    </div>
-
-    <div class="skill">
-        <div class="skill-label">
-            <span>CSS</span>
-            <span>80%</span>
-        </div>
-        <div class="skill-bar">
-            <span style="width: 80%;"></span>
-        </div>
-    </div>
-
-    <div class="skill">
-        <div class="skill-label">
-            <span>C++</span>
-            <span>100%</span>
-        </div>
-        <div class="skill-bar">
-            <span style="width: 100%;"></span>
-        </div>
-    </div>
-
-    <div class="skill">
-        <div class="skill-label">
-            <span>Basic Web Design</span>
-            <span>75%</span>
-        </div>
-        <div class="skill-bar">
-            <span style="width: 75%;"></span>
-        </div>
-    </div>
-
-    <div class="skill">
-        <div class="skill-label">
-            <span>Creative Thinking</span>
-            <span>99%</span>
-        </div>
-        <div class="skill-bar">
-            <span style="width: 99%;"></span>
-        </div>
-    </div>
-
-    <div class="skill">
-        <div class="skill-label">
-            <span>Problem Solving</span>
-            <span>75%</span>
-        </div>
-        <div class="skill-bar">
-            <span style="width: 75%;"></span>
-        </div>
-    </div>
-
-    <div class="skill">
-        <div class="skill-label">
-            <span>Java</span>
-            <span>80%</span>
-        </div>
-        <div class="skill-bar">
-            <span style="width: 80%;"></span>
-        </div>
-    </div>
-</section>
-        </section>
-
+        
         <section id="contact">
-            <h2>Contact Me</h2>
+            <p class="section-kicker"></p>
+            <h2>Let's Build Something</h2>
+
+            <p>
+                Do you have a creative idea or project? You can contact me through
+                email or phone.
+            </p>
 
             <p>
                 Email:
@@ -202,11 +348,23 @@
                     0949 128 7407
                 </a>
             </p>
+
+            <div class="contact-actions">
+                <a class="contact-button"
+                   href="mailto:zeckandreibelino@gmail.com">
+                    Email Me
+                </a>
+
+                <a class="contact-button"
+                   href="tel:09491287407">
+                    Call Me
+                </a>
+            </div>
         </section>
 
     </main>
 
-     <footer>
+    <footer>
         <p>&copy; 2026 Zeck Andrei Belino. All rights reserved.</p>
     </footer>
 
